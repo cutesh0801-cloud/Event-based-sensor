@@ -479,6 +479,9 @@ add_subdirectory_if_exists(hal_psee_plugins)
 ################################
 add_subdirectory(sdk)
 
+add_executable(main.cpp)
+target_link_libraries(PRIVATE MetavisionSDK::base MetavisionSDK::stream Threads::Threads)
+
 if (BUILD_SAMPLES)
     ################################
     #      Standalone samples     ##
