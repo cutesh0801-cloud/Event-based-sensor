@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\projects\4\openeb-main\evk_cd_profile\build\CMakeFiles\919308004f4b2f0ff755139b2171720f\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8756B6B7-B8E1-32B2-8C12-CF0DEFFBC98B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

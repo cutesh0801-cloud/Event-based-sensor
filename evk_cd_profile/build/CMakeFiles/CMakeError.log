@@ -1,0 +1,27 @@
+Determining if the include file pthread.h exists failed with the following output:
+Change Dir: C:/projects/4/openeb-main/evk_cd_profile/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe cmTC_27731.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:m && msbuild 버전 17.9.8+b34f75857(.NET Framework용)
+
+  Microsoft (R) C/C++ 최적화 컴파일러 버전 19.39.33523(x64)
+  Copyright (c) Microsoft Corporation. All rights reserved.
+  cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /std:c++17 /Fo"cmTC_27731.dir\Debug\\" /Fd"cmTC_27731.dir\Debug\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\projects\4\openeb-main\evk_cd_profile\build\CMakeFiles\CMakeTmp\CheckIncludeFile.cxx"
+  CheckIncludeFile.cxx
+C:\projects\4\openeb-main\evk_cd_profile\build\CMakeFiles\CMakeTmp\CheckIncludeFile.cxx(1,10): error C1083: 포함 파일을 열 수 없습니다. 'pthread.h': No such file or directory [C:\projects\4\openeb-main\evk_cd_profile\build\CMakeFiles\CMakeTmp\cmTC_27731.vcxproj]
+
+
+
+Looking for a CUDA compiler failed with the following output:
+-- Selecting Windows SDK version 10.0.22621.0 to target Windows 10.0.22631.
+CMake Error at C:/Program Files/CMake/share/cmake-3.21/Modules/CMakeDetermineCompilerId.cmake:460 (message):
+  No CUDA toolset found.
+Call Stack (most recent call first):
+  C:/Program Files/CMake/share/cmake-3.21/Modules/CMakeDetermineCompilerId.cmake:6 (CMAKE_DETERMINE_COMPILER_ID_BUILD)
+  C:/Program Files/CMake/share/cmake-3.21/Modules/CMakeDetermineCompilerId.cmake:59 (__determine_compiler_id_test)
+  C:/Program Files/CMake/share/cmake-3.21/Modules/CMakeDetermineCUDACompiler.cmake:283 (CMAKE_DETERMINE_COMPILER_ID)
+  CMakeLists.txt:2 (project)
+
+
+-- Configuring incomplete, errors occurred!
+See also "C:/projects/4/openeb-main/evk_cd_profile/build/CMakeFiles/CheckCUDA/CMakeFiles/CMakeOutput.log".
+
